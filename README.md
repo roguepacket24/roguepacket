@@ -1,45 +1,31 @@
 
-<h1 align="center">ROGUEPACKET</h1>
+# ROGUEPACKET
 
-<h3 align="center">Cybersecurity | Networking | Red Team</h3>
+Aspiring Cybersecurity Professional | Networking | Red Team
 
-<p align="center">
-  Learning, experimenting and building practical skills in cybersecurity.
-</p>
+I'm building my foundation in computer networking and cybersecurity through practical labs, hands-on projects, and continuous learning.
 
----
-
-### About Me
-
-- Cybersecurity student
-- Currently learning CCNA and networking fundamentals
-- Interested in Red Team operations and network security
-- Exploring Linux, networking and ethical hacking
-- Building practical labs and documenting my learning journey
-
-### Current Focus
-
+## Areas of Focus
 - Computer Networking
-- Cisco Networking
-- Linux Fundamentals
+- CCNA Concepts and Labs
 - Network Security
+- Linux Fundamentals
 - Ethical Hacking
 
-### Tools & Technologies
+## Current Learning
+- Cisco Networking
+- VLANs, Routing and Switching
+- Network Troubleshooting
+- Network Security Fundamentals
 
-- Cisco IOS
+## Tools & Technologies
+- Cisco Packet Tracer
 - EVE-NG
 - Wireshark
 - Linux
-- Git & GitHub
 
-### Projects
+## Projects
+*Practical networking and cybersecurity projects will be added here as I complete them.*
 
-Projects and practical labs will be added here as I build and document them.
-
----
-
-<p align="center">
-  <i>Think. Explore. Understand.</i>
-</p>
-# roguepacket
+## Connect
+- GitHub: https://github.com/roguepacket24
